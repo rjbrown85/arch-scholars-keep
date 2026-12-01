@@ -43,7 +43,7 @@
 
     /* Doom/Wolf3D Cabinet Console */
     #cabinet {
-      background: radial-gradient(circle, #2d2d35 0%, #15151a 100%);
+      background: #2d2d35;
       padding: 20px;
       border-radius: 30px;
       border: 8px solid #202025;
@@ -85,7 +85,7 @@
       content: '';
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: radial-gradient(circle, transparent 30%, rgba(0, 0, 0, 0.65) 100%);
+      background: transparent;
       pointer-events: none;
       z-index: 5;
     }
@@ -100,10 +100,7 @@
     .crt-overlay {
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: linear-gradient(
-        rgba(0, 0, 0, 0) 50%,
-        rgba(0, 0, 0, 0.07) 50%
-      );
+      background: rgba(0, 0, 0, 0);
       background-size: 100% 6px;
       pointer-events: none;
       z-index: 10;
@@ -112,11 +109,7 @@
     .crt-glare {
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: radial-gradient(
-        circle at 50% 12%,
-        rgba(255, 255, 255, 0.06) 0%,
-        rgba(255, 255, 255, 0) 65%
-      );
+      background: rgba(255, 255, 255, 0.06);
       pointer-events: none;
       z-index: 11;
     }
@@ -195,7 +188,7 @@
       left: 20px;
       right: 20px;
       bottom: 90px; /* Stay clear of status bar */
-      background: linear-gradient(to bottom, var(--snes-blue) 0%, var(--snes-dark-blue) 100%);
+      background: var(--snes-blue);
       border: 4px solid var(--snes-border-light);
       box-shadow: 
         inset 0 0 0 2px var(--snes-border-dark),
@@ -268,7 +261,7 @@
     }
 
     #start-screen {
-      background: linear-gradient(135deg, #2d0505 0%, #0c0202 100%);
+      background: #2d0505;
       cursor: pointer;
     }
 
@@ -344,7 +337,7 @@
     }
   </style>
 <style>:root{--grade:#BCEAA3;--deep:#205723;--cream:#fffdf7;--clay:inset 2px 3px 4px #ffffffb3,inset -3px -5px 7px #24122221,0 5px 0 color-mix(in srgb,var(--deep) 42%,transparent),0 10px 20px #32212c20}
-body{background:radial-gradient(ellipse at top left,var(--cream),transparent 65%),var(--grade)!important;font-family:'Avenir Next',Arial,sans-serif}
+body{background:var(--cream),var(--grade)!important;font-family:'Avenir Next',Arial,sans-serif}
 h1,h2,h3,.brand-font,.game-title{font-family:'Avenir Next',Arial,sans-serif!important;font-weight:900;letter-spacing:-.025em}
 button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:4px solid #1471b8;outline-offset:3px}
 button:not(:disabled){cursor:pointer}
@@ -352,7 +345,7 @@ button:not(:disabled){cursor:pointer}
 button:not(.remove-btn):not(.crossword-cell),select{box-shadow:inset 1px 2px 2px #ffffff69,inset -1px -3px 4px #0002,0 3px 0 #29192844;border-radius:14px}
 button:active:not(:disabled){translate:0 2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-:root{--snes-blue:#2d632f;--snes-dark-blue:#193e22;--snes-gold:#bceaa3}#cabinet{background:linear-gradient(145deg,#427946,#16391d)}#hero{width:100%;padding:9px;font:bold 16px Arial;color:#16391d;background:#eeffe4}label[for=hero]{color:white;font:bold 16px Arial}</style><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+:root{--snes-blue:#2d632f;--snes-dark-blue:#193e22;--snes-gold:#bceaa3}#cabinet{background:#427946}#hero{width:100%;padding:9px;font:bold 16px Arial;color:#16391d;background:#eeffe4}label[for=hero]{color:white;font:bold 16px Arial}</style><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{--subject-canvas:#BCEAA3;--subject-ink:#205723;--relief:inset 1px 2px 2px #ffffff80,inset -1px -3px 4px #00000015,0 3px 0 #24202445}body{background:var(--subject-canvas)!important;font-family:Arial,sans-serif}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #00668c;outline-offset:3px}button:not(.crossword-cell):not(.letter):not(.segment),.card-front,.card-back,.mode-card,.qcard,.answer,.setup-box,.win-card,.prompt,.glass-panel{border-radius:14px;box-shadow:var(--relief)}#cabinet{background:#31613a}#crt-overlay,#crt-curvature,#crt-glare{display:none}</style><style>#start-screen{background:#e4f5db;color:#193c20}#start-title-banner{font:900 clamp(22px,4vw,44px) Arial;color:#205723;text-shadow:none}#start-subtitle-banner{display:none}label[for=hero],#start-screen .instructions{color:#193c20!important;text-shadow:none}#start-screen .retro-btn{background:#205723;color:white;text-shadow:none;font:bold 15px Arial!important}#hero{font-size:18px}#start-screen #instructions-step{background:#fffdf7;border-radius:14px;color:#193c20}</style></head>
 <body>
 
   <div id="game-wrapper">
@@ -1329,7 +1322,7 @@ button:active:not(:disabled){translate:0 2px}
       playBGM();
       const panel = document.getElementById("dialogue-panel");
       if (panel) {
-        panel.style.background = "linear-gradient(135deg, #3a2410 0%, #160c05 100%)";
+        panel.style.background = "#3a2410";
         panel.style.borderColor = "#e3c84a";
       }
       showTextBox("LIBRARY BOOKSHELF\n\n" + BOOKSHELF_HINTS[key], [
@@ -1348,11 +1341,11 @@ button:active:not(:disabled){translate:0 2px}
 
       // Color theme panel background dynamically
       const themeColors = {
-        math: { bg: "linear-gradient(135deg, #103010 0%, #051505 100%)", border: "#52e05a" },
-        reading: { bg: "linear-gradient(135deg, #3d2008 0%, #1a0b02 100%)", border: "#ffb040" },
-        writing: { bg: "linear-gradient(135deg, #0a2d3d 0%, #03131c 100%)", border: "#3ca0c7" },
-        unitive: { bg: "linear-gradient(135deg, #25103a 0%, #10051a 100%)", border: "#c580ff" },
-        final: { bg: "linear-gradient(135deg, #380808 0%, #150202 100%)", border: "#ff4040" }
+        math: { bg: "#103010", border: "#52e05a" },
+        reading: { bg: "#3d2008", border: "#ffb040" },
+        writing: { bg: "#0a2d3d", border: "#3ca0c7" },
+        unitive: { bg: "#25103a", border: "#c580ff" },
+        final: { bg: "#380808", border: "#ff4040" }
       };
       const theme = themeColors[category] || themeColors.final;
       const panel = document.getElementById("dialogue-panel");
@@ -1498,15 +1491,11 @@ button:active:not(:disabled){translate:0 2px}
       // 1. Per-floor themed Ceiling & Floor gradients
       const _th = floorTheme();
       currentFog = _th.fog;
-      const ceilingGrad = ctx.createLinearGradient(0, 0, 0, h/2);
-      ceilingGrad.addColorStop(0, _th.ceil[0]);
-      ceilingGrad.addColorStop(1, _th.ceil[1]);
+      const ceilingGrad = _th.ceil[0];
       ctx.fillStyle = ceilingGrad;
       ctx.fillRect(0, 0, w, h/2);
 
-      const floorGrad = ctx.createLinearGradient(0, h/2, 0, h);
-      floorGrad.addColorStop(0, _th.floor[0]);
-      floorGrad.addColorStop(1, _th.floor[1]);
+      const floorGrad = _th.floor[0];
       ctx.fillStyle = floorGrad;
       ctx.fillRect(0, h/2, w, h/2);
 
@@ -2052,12 +2041,7 @@ button:active:not(:disabled){translate:0 2px}
         const fw = size / flutes;
         for (let i = 0; i < flutes; i++) {
           const fx = i * fw;
-          const grad = g.createLinearGradient(fx, 0, fx + fw, 0);
-          grad.addColorStop(0, palette.dark);
-          grad.addColorStop(0.25, palette.block2);
-          grad.addColorStop(0.5, palette.light);
-          grad.addColorStop(0.75, palette.block);
-          grad.addColorStop(1, palette.dark);
+          const grad = palette.dark;
 
           g.fillStyle = grad;
           g.fillRect(fx, 0, fw, size);
@@ -2130,10 +2114,7 @@ button:active:not(:disabled){translate:0 2px}
         const stepHeight = size / 8; // 8 steps
         for (let i = 0; i < 8; i++) {
           const y = i * stepHeight;
-          const grad = g.createLinearGradient(0, y, 0, y + stepHeight);
-          grad.addColorStop(0, "#8b6c56"); // top of step (lit)
-          grad.addColorStop(0.3, "#5a4538"); // middle
-          grad.addColorStop(1, "#1a120e"); // shadow underneath
+          const grad = "#8b6c56";
           
           g.fillStyle = grad;
           g.fillRect(0, y, size, stepHeight);
@@ -2514,7 +2495,7 @@ button:active:not(:disabled){translate:0 2px}
       playBGM();
       const panel = document.getElementById("dialogue-panel");
       if (panel) {
-        panel.style.background = "linear-gradient(135deg, #06303d 0%, #021016 100%)";
+        panel.style.background = "#06303d";
         panel.style.borderColor = "#49c0ff";
       }
       const choices = [];
